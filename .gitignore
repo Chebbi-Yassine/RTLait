@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Tests et outils
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Résultats générés à l'exécution (la base est recréée au premier lancement)
+results/*.db
+results/*.db-journal
+
+# Gurobi (licence personnelle et journaux)
+gurobi.lic
+*.log
+
+# Streamlit (secrets locaux)
+.streamlit/secrets.toml
+
+# Éditeurs et systèmes
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*

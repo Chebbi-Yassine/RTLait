@@ -1,0 +1,5 @@
+line_id,name,regular_h,max_overtime_h,overtime_cost,fixed_cost_day,max_setups_day
+PAST,Pasteurisation et conditionnement,16,4,60,400,2
+UHT,Stérilisation UHT,16,4,60,500,1
+FERM,Fermentation (yaourt),16,4,60,350,1
+FROM,Fromagerie et beurrerie,16,4,60,300,2

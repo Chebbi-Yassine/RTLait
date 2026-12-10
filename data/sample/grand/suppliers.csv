@@ -1,0 +1,15 @@
+supplier_id,name,lat,lon,price_tnd_l,fat_pct,protein_pct,acidity_dornic,reliability,min_offtake_pct
+CC01,Centre de collecte Béja Nord (fictif),36.78,9.2,1.398,3.54,3.34,16.5,0.86,0.6
+CC02,Centre de collecte Mateur (fictif),37.04,9.66,1.305,3.57,3.08,15.3,0.91,0.6
+CC03,Centre de collecte Jendouba (fictif),36.5,8.78,1.349,3.4,3.01,16.0,0.88,0.6
+CC04,Centre de collecte Bou Salem (fictif),36.61,8.97,1.441,4.01,3.28,15.6,0.98,0.6
+CC05,Centre de collecte Siliana (fictif),36.08,9.37,1.354,3.45,3.24,18.6,0.85,0.6
+CC06,Centre de collecte Zaghouan (fictif),36.4,10.14,1.348,3.47,3.33,16.8,0.89,0.6
+CC07,Centre de collecte Mornag (fictif),36.68,10.29,1.421,3.3,3.12,16.7,0.98,0.6
+CC08,Centre de collecte Kairouan (fictif),35.68,10.1,1.252,3.52,3.39,16.3,0.97,0.6
+CC09,Centre de collecte Sidi Bouzid (fictif),35.04,9.48,1.253,4.02,3.07,15.6,0.87,0.6
+CC10,Centre de collecte Mahdia (fictif),35.5,11.06,1.445,3.9,3.31,16.4,0.95,0.6
+CC11,Centre de collecte Nabeul (fictif),36.45,10.7,1.286,3.83,3.08,16.5,0.96,0.6
+CC12,Centre de collecte Sfax (fictif),34.74,10.7,1.247,3.19,3.26,15.9,0.95,0.6
+CC13,Centre de collecte Kef (fictif),36.17,8.71,1.324,3.93,3.12,16.0,0.91,0.6
+CC14,Centre de collecte Bizerte (fictif),37.27,9.86,1.233,3.9,3.37,16.7,0.94,0.6

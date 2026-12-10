@@ -1,0 +1,37 @@
+client_id,name,zone_id,lat,lon,tw_open_min,tw_close_min,service_min,priority
+TUN01,Grande surface Tunis 1 (fictif),TUN,36.7997,10.1396,360,660,20,1.0
+TUN02,Grossiste Tunis 2 (fictif),TUN,36.8542,10.1518,540,720,20,1.0
+TUN03,Supérette Tunis 3 (fictif),TUN,36.8391,10.1691,420,660,20,1.0
+ARI01,Grande surface Ariana 1 (fictif),ARI,36.8712,10.2162,480,660,20,1.0
+ARI02,Grossiste Ariana 2 (fictif),ARI,36.9193,10.1987,540,780,20,1.0
+ARI03,Supérette Ariana 3 (fictif),ARI,36.898,10.2246,420,600,20,1.0
+BAR01,Grande surface Ben Arous 1 (fictif),BAR,36.6838,10.2256,540,840,20,1.0
+BAR02,Grossiste Ben Arous 2 (fictif),BAR,36.7553,10.2409,540,840,20,1.0
+BAR03,Supérette Ben Arous 3 (fictif),BAR,36.7639,10.1734,360,660,20,1.0
+BIZ01,Grande surface Bizerte 1 (fictif),BIZ,37.3375,9.8481,360,660,20,1.0
+BIZ02,Grossiste Bizerte 2 (fictif),BIZ,37.2982,9.8609,480,780,20,1.0
+BIZ03,Supérette Bizerte 3 (fictif),BIZ,37.2375,9.8821,420,720,20,1.0
+NAB01,Grande surface Nabeul 1 (fictif),NAB,36.4085,10.7225,420,600,20,1.0
+NAB02,Grossiste Nabeul 2 (fictif),NAB,36.4587,10.7205,420,660,20,1.0
+NAB03,Supérette Nabeul 3 (fictif),NAB,36.413,10.7721,420,660,20,1.0
+SOU01,Grande surface Sousse 1 (fictif),SOU,35.8648,10.6748,420,600,20,1.0
+SOU02,Grossiste Sousse 2 (fictif),SOU,35.8165,10.6559,360,540,20,1.0
+SOU03,Supérette Sousse 3 (fictif),SOU,35.7686,10.629,420,660,20,1.0
+MON01,Grande surface Monastir 1 (fictif),MON,35.7926,10.797,360,600,20,1.0
+MON02,Grossiste Monastir 2 (fictif),MON,35.7528,10.7837,480,780,20,1.0
+MON03,Supérette Monastir 3 (fictif),MON,35.7333,10.8106,360,660,20,1.0
+SFX01,Grande surface Sfax 1 (fictif),SFX,34.686,10.8242,480,780,20,1.0
+SFX02,Grossiste Sfax 2 (fictif),SFX,34.7406,10.7284,360,660,20,1.0
+SFX03,Supérette Sfax 3 (fictif),SFX,34.7195,10.816,480,780,20,1.0
+KAI01,Grande surface Kairouan 1 (fictif),KAI,35.707,10.0588,540,780,20,1.0
+KAI02,Grossiste Kairouan 2 (fictif),KAI,35.7534,10.0741,420,600,20,1.0
+KAI03,Supérette Kairouan 3 (fictif),KAI,35.7793,10.1552,360,600,20,1.0
+BEJ01,Grande surface Béja 1 (fictif),BEJ,36.7067,9.2128,360,540,20,1.0
+BEJ02,Grossiste Béja 2 (fictif),BEJ,36.7709,9.2037,360,540,20,1.0
+BEJ03,Supérette Béja 3 (fictif),BEJ,36.7247,9.2192,420,660,20,1.0
+JEN01,Grande surface Jendouba 1 (fictif),JEN,36.5353,8.7355,540,840,20,1.0
+JEN02,Grossiste Jendouba 2 (fictif),JEN,36.5014,8.7777,360,660,20,1.0
+JEN03,Supérette Jendouba 3 (fictif),JEN,36.4739,8.7371,540,780,20,1.0
+GAB01,Grande surface Gabès 1 (fictif),GAB,33.8403,10.1192,480,720,20,1.0
+GAB02,Grossiste Gabès 2 (fictif),GAB,33.8866,10.0942,360,660,20,1.0
+GAB03,Supérette Gabès 3 (fictif),GAB,33.9028,10.1077,420,660,20,1.0

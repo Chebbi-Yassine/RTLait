@@ -1,0 +1,7 @@
+product_id,name,family,temp_class,unit,shelf_life_d,min_residual_life_d,milk_per_unit,pallet_per_unit,kg_per_unit,holding_cost,waste_cost,shortage_penalty,priority,safety_stock
+LP,Lait pasteurisé demi-écrémé 1 L,LAIT,FROID,L,3,2,1.0,0.001667,1.03,0.01,1.6,4.0,1.0,750
+UHT,Lait UHT demi-écrémé 1 L,LAIT,AMBIANT,L,90,30,1.0,0.001389,1.04,0.004,1.8,3.5,0.8,2000
+YA,Yaourt nature (kg),YAOURT,FROID,kg,21,10,1.0,0.002,1.0,0.012,3.0,6.0,1.0,300
+LB,Lben 1 L,LBEN,FROID,L,5,3,1.0,0.001667,1.03,0.01,1.5,4.0,0.9,200
+FF,Fromage frais (kg),FROMAGE,FROID,kg,10,5,5.0,0.0025,1.0,0.03,9.0,15.0,0.8,75
+BE,Beurre (kg),CREME,FROID,kg,60,20,2.2,0.002,1.0,0.02,12.0,18.0,0.7,40

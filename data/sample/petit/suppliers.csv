@@ -1,0 +1,5 @@
+supplier_id,name,lat,lon,price_tnd_l,fat_pct,protein_pct,acidity_dornic,reliability,min_offtake_pct
+CC01,Centre de collecte Béja Nord (fictif),36.78,9.2,1.398,3.54,3.34,16.5,0.86,0.6
+CC02,Centre de collecte Mateur (fictif),37.04,9.66,1.368,3.92,3.18,15.5,0.92,0.6
+CC03,Centre de collecte Jendouba (fictif),36.5,8.78,1.399,3.29,3.19,15.1,0.87,0.6
+CC04,Centre de collecte Bou Salem (fictif),36.61,8.97,1.25,3.58,3.09,16.5,0.91,0.6

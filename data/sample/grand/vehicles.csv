@@ -1,0 +1,4 @@
+vehicle_type,name,refrigerated,capacity_kg,cost_km,fixed_cost_day,speed_kmh,co2_kg_km,count_per_platform
+FR8,Camion frigorifique 8 t,1,6000,1.1,180,50,0.95,3
+FR3,"Fourgon frigorifique 3,5 t",1,1500,0.7,110,60,0.45,2
+ISO3,"Fourgon isotherme 3,5 t",0,1500,0.6,90,60,0.38,1

@@ -1,0 +1,4167 @@
+{
+ "suppliers": [
+  {
+   "supplier_id": "CC01",
+   "name": "Centre de collecte Béja Nord (fictif)",
+   "lat": 36.78,
+   "lon": 9.2,
+   "price_tnd_l": 1.398,
+   "fat_pct": 3.54,
+   "protein_pct": 3.34,
+   "acidity_dornic": 16.5,
+   "reliability": 0.86,
+   "min_offtake_pct": 0.6
+  },
+  {
+   "supplier_id": "CC02",
+   "name": "Centre de collecte Mateur (fictif)",
+   "lat": 37.04,
+   "lon": 9.66,
+   "price_tnd_l": 1.368,
+   "fat_pct": 3.92,
+   "protein_pct": 3.18,
+   "acidity_dornic": 15.5,
+   "reliability": 0.92,
+   "min_offtake_pct": 0.6
+  },
+  {
+   "supplier_id": "CC03",
+   "name": "Centre de collecte Jendouba (fictif)",
+   "lat": 36.5,
+   "lon": 8.78,
+   "price_tnd_l": 1.399,
+   "fat_pct": 3.29,
+   "protein_pct": 3.19,
+   "acidity_dornic": 15.1,
+   "reliability": 0.87,
+   "min_offtake_pct": 0.6
+  },
+  {
+   "supplier_id": "CC04",
+   "name": "Centre de collecte Bou Salem (fictif)",
+   "lat": 36.61,
+   "lon": 8.97,
+   "price_tnd_l": 1.25,
+   "fat_pct": 3.58,
+   "protein_pct": 3.09,
+   "acidity_dornic": 16.5,
+   "reliability": 0.91,
+   "min_offtake_pct": 0.6
+  }
+ ],
+ "supplier_availability": [
+  {
+   "supplier_id": "CC01",
+   "day": 1,
+   "available_l": 12913
+  },
+  {
+   "supplier_id": "CC01",
+   "day": 2,
+   "available_l": 12501
+  },
+  {
+   "supplier_id": "CC01",
+   "day": 3,
+   "available_l": 12549
+  },
+  {
+   "supplier_id": "CC01",
+   "day": 4,
+   "available_l": 11286
+  },
+  {
+   "supplier_id": "CC01",
+   "day": 5,
+   "available_l": 11905
+  },
+  {
+   "supplier_id": "CC01",
+   "day": 6,
+   "available_l": 11752
+  },
+  {
+   "supplier_id": "CC01",
+   "day": 7,
+   "available_l": 12819
+  },
+  {
+   "supplier_id": "CC02",
+   "day": 1,
+   "available_l": 10232
+  },
+  {
+   "supplier_id": "CC02",
+   "day": 2,
+   "available_l": 11577
+  },
+  {
+   "supplier_id": "CC02",
+   "day": 3,
+   "available_l": 11232
+  },
+  {
+   "supplier_id": "CC02",
+   "day": 4,
+   "available_l": 11454
+  },
+  {
+   "supplier_id": "CC02",
+   "day": 5,
+   "available_l": 10744
+  },
+  {
+   "supplier_id": "CC02",
+   "day": 6,
+   "available_l": 11828
+  },
+  {
+   "supplier_id": "CC02",
+   "day": 7,
+   "available_l": 11692
+  },
+  {
+   "supplier_id": "CC03",
+   "day": 1,
+   "available_l": 10293
+  },
+  {
+   "supplier_id": "CC03",
+   "day": 2,
+   "available_l": 10392
+  },
+  {
+   "supplier_id": "CC03",
+   "day": 3,
+   "available_l": 10748
+  },
+  {
+   "supplier_id": "CC03",
+   "day": 4,
+   "available_l": 9721
+  },
+  {
+   "supplier_id": "CC03",
+   "day": 5,
+   "available_l": 9793
+  },
+  {
+   "supplier_id": "CC03",
+   "day": 6,
+   "available_l": 9951
+  },
+  {
+   "supplier_id": "CC03",
+   "day": 7,
+   "available_l": 9503
+  },
+  {
+   "supplier_id": "CC04",
+   "day": 1,
+   "available_l": 9479
+  },
+  {
+   "supplier_id": "CC04",
+   "day": 2,
+   "available_l": 9288
+  },
+  {
+   "supplier_id": "CC04",
+   "day": 3,
+   "available_l": 8730
+  },
+  {
+   "supplier_id": "CC04",
+   "day": 4,
+   "available_l": 9478
+  },
+  {
+   "supplier_id": "CC04",
+   "day": 5,
+   "available_l": 9439
+  },
+  {
+   "supplier_id": "CC04",
+   "day": 6,
+   "available_l": 8838
+  },
+  {
+   "supplier_id": "CC04",
+   "day": 7,
+   "available_l": 8695
+  }
+ ],
+ "products": [
+  {
+   "product_id": "LP",
+   "name": "Lait pasteurisé demi-écrémé 1 L",
+   "family": "LAIT",
+   "temp_class": "FROID",
+   "unit": "L",
+   "shelf_life_d": 3,
+   "min_residual_life_d": 2,
+   "milk_per_unit": 1.0,
+   "pallet_per_unit": 0.001667,
+   "kg_per_unit": 1.03,
+   "holding_cost": 0.01,
+   "waste_cost": 1.6,
+   "shortage_penalty": 4.0,
+   "priority": 1.0,
+   "safety_stock": 750
+  },
+  {
+   "product_id": "UHT",
+   "name": "Lait UHT demi-écrémé 1 L",
+   "family": "LAIT",
+   "temp_class": "AMBIANT",
+   "unit": "L",
+   "shelf_life_d": 90,
+   "min_residual_life_d": 30,
+   "milk_per_unit": 1.0,
+   "pallet_per_unit": 0.001389,
+   "kg_per_unit": 1.04,
+   "holding_cost": 0.004,
+   "waste_cost": 1.8,
+   "shortage_penalty": 3.5,
+   "priority": 0.8,
+   "safety_stock": 2000
+  },
+  {
+   "product_id": "YA",
+   "name": "Yaourt nature (kg)",
+   "family": "YAOURT",
+   "temp_class": "FROID",
+   "unit": "kg",
+   "shelf_life_d": 21,
+   "min_residual_life_d": 10,
+   "milk_per_unit": 1.0,
+   "pallet_per_unit": 0.002,
+   "kg_per_unit": 1.0,
+   "holding_cost": 0.012,
+   "waste_cost": 3.0,
+   "shortage_penalty": 6.0,
+   "priority": 1.0,
+   "safety_stock": 300
+  },
+  {
+   "product_id": "LB",
+   "name": "Lben 1 L",
+   "family": "LBEN",
+   "temp_class": "FROID",
+   "unit": "L",
+   "shelf_life_d": 5,
+   "min_residual_life_d": 3,
+   "milk_per_unit": 1.0,
+   "pallet_per_unit": 0.001667,
+   "kg_per_unit": 1.03,
+   "holding_cost": 0.01,
+   "waste_cost": 1.5,
+   "shortage_penalty": 4.0,
+   "priority": 0.9,
+   "safety_stock": 200
+  },
+  {
+   "product_id": "FF",
+   "name": "Fromage frais (kg)",
+   "family": "FROMAGE",
+   "temp_class": "FROID",
+   "unit": "kg",
+   "shelf_life_d": 10,
+   "min_residual_life_d": 5,
+   "milk_per_unit": 5.0,
+   "pallet_per_unit": 0.0025,
+   "kg_per_unit": 1.0,
+   "holding_cost": 0.03,
+   "waste_cost": 9.0,
+   "shortage_penalty": 15.0,
+   "priority": 0.8,
+   "safety_stock": 75
+  },
+  {
+   "product_id": "BE",
+   "name": "Beurre (kg)",
+   "family": "CREME",
+   "temp_class": "FROID",
+   "unit": "kg",
+   "shelf_life_d": 60,
+   "min_residual_life_d": 20,
+   "milk_per_unit": 2.2,
+   "pallet_per_unit": 0.002,
+   "kg_per_unit": 1.0,
+   "holding_cost": 0.02,
+   "waste_cost": 12.0,
+   "shortage_penalty": 18.0,
+   "priority": 0.7,
+   "safety_stock": 40
+  }
+ ],
+ "quality_specs": [
+  {
+   "family": "LAIT",
+   "attribute": "MG",
+   "min_pct": 1.5,
+   "max_pct": 1.8
+  },
+  {
+   "family": "LAIT",
+   "attribute": "PROT",
+   "min_pct": 2.9,
+   "max_pct": 10.0
+  },
+  {
+   "family": "YAOURT",
+   "attribute": "MG",
+   "min_pct": 2.8,
+   "max_pct": 3.5
+  },
+  {
+   "family": "YAOURT",
+   "attribute": "PROT",
+   "min_pct": 3.5,
+   "max_pct": 10.0
+  },
+  {
+   "family": "LBEN",
+   "attribute": "MG",
+   "min_pct": 1.0,
+   "max_pct": 2.0
+  },
+  {
+   "family": "LBEN",
+   "attribute": "PROT",
+   "min_pct": 2.9,
+   "max_pct": 10.0
+  },
+  {
+   "family": "FROMAGE",
+   "attribute": "MG",
+   "min_pct": 3.3,
+   "max_pct": 4.5
+  },
+  {
+   "family": "FROMAGE",
+   "attribute": "PROT",
+   "min_pct": 3.1,
+   "max_pct": 10.0
+  }
+ ],
+ "families": [
+  {
+   "family": "LAIT",
+   "max_acidity": 18.0,
+   "powder_max_share": 0.0
+  },
+  {
+   "family": "YAOURT",
+   "max_acidity": 18.0,
+   "powder_max_share": 0.05
+  },
+  {
+   "family": "LBEN",
+   "max_acidity": 20.0,
+   "powder_max_share": 0.0
+  },
+  {
+   "family": "FROMAGE",
+   "max_acidity": 17.5,
+   "powder_max_share": 0.0
+  },
+  {
+   "family": "CREME",
+   "max_acidity": 20.0,
+   "powder_max_share": 0.0
+  }
+ ],
+ "lines": [
+  {
+   "line_id": "PAST",
+   "name": "Pasteurisation et conditionnement",
+   "regular_h": 16,
+   "max_overtime_h": 4,
+   "overtime_cost": 60,
+   "fixed_cost_day": 400,
+   "max_setups_day": 2
+  },
+  {
+   "line_id": "UHT",
+   "name": "Stérilisation UHT",
+   "regular_h": 16,
+   "max_overtime_h": 4,
+   "overtime_cost": 60,
+   "fixed_cost_day": 500,
+   "max_setups_day": 1
+  },
+  {
+   "line_id": "FERM",
+   "name": "Fermentation (yaourt)",
+   "regular_h": 16,
+   "max_overtime_h": 4,
+   "overtime_cost": 60,
+   "fixed_cost_day": 350,
+   "max_setups_day": 1
+  },
+  {
+   "line_id": "FROM",
+   "name": "Fromagerie et beurrerie",
+   "regular_h": 16,
+   "max_overtime_h": 4,
+   "overtime_cost": 60,
+   "fixed_cost_day": 300,
+   "max_setups_day": 2
+  }
+ ],
+ "line_products": [
+  {
+   "line_id": "PAST",
+   "product_id": "LP",
+   "rate_u_h": 4000,
+   "setup_h": 0.5,
+   "setup_cost": 150,
+   "lot_min": 1500.0,
+   "lot_max": 40000,
+   "var_cost": 0.1
+  },
+  {
+   "line_id": "PAST",
+   "product_id": "LB",
+   "rate_u_h": 2500,
+   "setup_h": 0.5,
+   "setup_cost": 150,
+   "lot_min": 750.0,
+   "lot_max": 20000,
+   "var_cost": 0.14
+  },
+  {
+   "line_id": "UHT",
+   "product_id": "UHT",
+   "rate_u_h": 2500,
+   "setup_h": 1.0,
+   "setup_cost": 300,
+   "lot_min": 2500.0,
+   "lot_max": 40000,
+   "var_cost": 0.16
+  },
+  {
+   "line_id": "FERM",
+   "product_id": "YA",
+   "rate_u_h": 800,
+   "setup_h": 1.0,
+   "setup_cost": 250,
+   "lot_min": 1000.0,
+   "lot_max": 12000,
+   "var_cost": 0.35
+  },
+  {
+   "line_id": "FROM",
+   "product_id": "FF",
+   "rate_u_h": 200,
+   "setup_h": 1.0,
+   "setup_cost": 200,
+   "lot_min": 200.0,
+   "lot_max": 3000,
+   "var_cost": 0.9
+  },
+  {
+   "line_id": "FROM",
+   "product_id": "BE",
+   "rate_u_h": 100,
+   "setup_h": 1.0,
+   "setup_cost": 200,
+   "lot_min": 100.0,
+   "lot_max": 1500,
+   "var_cost": 1.1
+  }
+ ],
+ "line_calendar": [
+  {
+   "line_id": "PAST",
+   "day": 1,
+   "availability": 1.0
+  },
+  {
+   "line_id": "PAST",
+   "day": 2,
+   "availability": 1.0
+  },
+  {
+   "line_id": "PAST",
+   "day": 3,
+   "availability": 1.0
+  },
+  {
+   "line_id": "PAST",
+   "day": 4,
+   "availability": 1.0
+  },
+  {
+   "line_id": "PAST",
+   "day": 5,
+   "availability": 1.0
+  },
+  {
+   "line_id": "PAST",
+   "day": 6,
+   "availability": 1.0
+  },
+  {
+   "line_id": "PAST",
+   "day": 7,
+   "availability": 1.0
+  },
+  {
+   "line_id": "UHT",
+   "day": 1,
+   "availability": 1.0
+  },
+  {
+   "line_id": "UHT",
+   "day": 2,
+   "availability": 1.0
+  },
+  {
+   "line_id": "UHT",
+   "day": 3,
+   "availability": 1.0
+  },
+  {
+   "line_id": "UHT",
+   "day": 4,
+   "availability": 1.0
+  },
+  {
+   "line_id": "UHT",
+   "day": 5,
+   "availability": 1.0
+  },
+  {
+   "line_id": "UHT",
+   "day": 6,
+   "availability": 1.0
+  },
+  {
+   "line_id": "UHT",
+   "day": 7,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FERM",
+   "day": 1,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FERM",
+   "day": 2,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FERM",
+   "day": 3,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FERM",
+   "day": 4,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FERM",
+   "day": 5,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FERM",
+   "day": 6,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FERM",
+   "day": 7,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FROM",
+   "day": 1,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FROM",
+   "day": 2,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FROM",
+   "day": 3,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FROM",
+   "day": 4,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FROM",
+   "day": 5,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FROM",
+   "day": 6,
+   "availability": 1.0
+  },
+  {
+   "line_id": "FROM",
+   "day": 7,
+   "availability": 1.0
+  }
+ ],
+ "cold_rooms": [
+  {
+   "temp_class": "FROID",
+   "capacity_pal": 60
+  },
+  {
+   "temp_class": "AMBIANT",
+   "capacity_pal": 75
+  }
+ ],
+ "initial_stock": [
+  {
+   "product_id": "UHT",
+   "age_d": 5,
+   "qty": 4000
+  },
+  {
+   "product_id": "YA",
+   "age_d": 2,
+   "qty": 750
+  },
+  {
+   "product_id": "BE",
+   "age_d": 5,
+   "qty": 150
+  }
+ ],
+ "platforms": [
+  {
+   "platform_id": "P0",
+   "name": "Usine (fictive), Béja",
+   "lat": 36.725,
+   "lon": 9.182,
+   "is_plant": 1,
+   "fixed_cost_day": 0,
+   "invest_tnd": 0,
+   "base_cap_pal": 10.0,
+   "module_cap_pal": 5.0,
+   "module_cost_day": 100,
+   "module_invest_tnd": 150000,
+   "max_modules": 2,
+   "handling_cost": 1.0,
+   "available": 1
+  },
+  {
+   "platform_id": "P1",
+   "name": "Plateforme Ben Arous",
+   "lat": 36.753,
+   "lon": 10.219,
+   "is_plant": 0,
+   "fixed_cost_day": 900,
+   "invest_tnd": 900000,
+   "base_cap_pal": 20.0,
+   "module_cap_pal": 7.5,
+   "module_cost_day": 120,
+   "module_invest_tnd": 180000,
+   "max_modules": 3,
+   "handling_cost": 1.5,
+   "available": 1
+  },
+  {
+   "platform_id": "P2",
+   "name": "Plateforme Bizerte",
+   "lat": 37.274,
+   "lon": 9.873,
+   "is_plant": 0,
+   "fixed_cost_day": 600,
+   "invest_tnd": 600000,
+   "base_cap_pal": 10.0,
+   "module_cap_pal": 5.0,
+   "module_cost_day": 110,
+   "module_invest_tnd": 150000,
+   "max_modules": 2,
+   "handling_cost": 1.5,
+   "available": 1
+  },
+  {
+   "platform_id": "P4",
+   "name": "Plateforme Sousse",
+   "lat": 35.825,
+   "lon": 10.636,
+   "is_plant": 0,
+   "fixed_cost_day": 750,
+   "invest_tnd": 750000,
+   "base_cap_pal": 15.0,
+   "module_cap_pal": 7.5,
+   "module_cost_day": 120,
+   "module_invest_tnd": 180000,
+   "max_modules": 2,
+   "handling_cost": 1.5,
+   "available": 1
+  }
+ ],
+ "zones": [
+  {
+   "zone_id": "TUN",
+   "name": "Tunis",
+   "lat": 36.806,
+   "lon": 10.181
+  },
+  {
+   "zone_id": "BAR",
+   "name": "Ben Arous",
+   "lat": 36.753,
+   "lon": 10.219
+  },
+  {
+   "zone_id": "BIZ",
+   "name": "Bizerte",
+   "lat": 37.274,
+   "lon": 9.873
+  },
+  {
+   "zone_id": "BEJ",
+   "name": "Béja",
+   "lat": 36.725,
+   "lon": 9.182
+  },
+  {
+   "zone_id": "SOU",
+   "name": "Sousse",
+   "lat": 35.825,
+   "lon": 10.636
+  },
+  {
+   "zone_id": "NAB",
+   "name": "Nabeul",
+   "lat": 36.456,
+   "lon": 10.737
+  }
+ ],
+ "clients": [
+  {
+   "client_id": "TUN01",
+   "name": "Grande surface Tunis 1 (fictif)",
+   "zone_id": "TUN",
+   "lat": 36.8149,
+   "lon": 10.2082,
+   "tw_open_min": 360,
+   "tw_close_min": 660,
+   "service_min": 20,
+   "priority": 1.0
+  },
+  {
+   "client_id": "TUN02",
+   "name": "Grossiste Tunis 2 (fictif)",
+   "zone_id": "TUN",
+   "lat": 36.7891,
+   "lon": 10.1778,
+   "tw_open_min": 360,
+   "tw_close_min": 600,
+   "service_min": 20,
+   "priority": 1.0
+  },
+  {
+   "client_id": "BAR01",
+   "name": "Grande surface Ben Arous 1 (fictif)",
+   "zone_id": "BAR",
+   "lat": 36.7865,
+   "lon": 10.2989,
+   "tw_open_min": 420,
+   "tw_close_min": 720,
+   "service_min": 20,
+   "priority": 1.0
+  },
+  {
+   "client_id": "BAR02",
+   "name": "Grossiste Ben Arous 2 (fictif)",
+   "zone_id": "BAR",
+   "lat": 36.7618,
+   "lon": 10.2026,
+   "tw_open_min": 420,
+   "tw_close_min": 600,
+   "service_min": 20,
+   "priority": 1.0
+  },
+  {
+   "client_id": "BIZ01",
+   "name": "Grande surface Bizerte 1 (fictif)",
+   "zone_id": "BIZ",
+   "lat": 37.2306,
+   "lon": 9.8766,
+   "tw_open_min": 360,
+   "tw_close_min": 600,
+   "service_min": 20,
+   "priority": 1.0
+  },
+  {
+   "client_id": "BIZ02",
+   "name": "Grossiste Bizerte 2 (fictif)",
+   "zone_id": "BIZ",
+   "lat": 37.3145,
+   "lon": 9.8792,
+   "tw_open_min": 420,
+   "tw_close_min": 660,
+   "service_min": 20,
+   "priority": 1.0
+  },
+  {
+   "client_id": "BEJ01",
+   "name": "Grande surface Béja 1 (fictif)",
+   "zone_id": "BEJ",
+   "lat": 36.777,
+   "lon": 9.2053,
+   "tw_open_min": 360,
+   "tw_close_min": 540,
+   "service_min": 20,
+   "priority": 1.0
+  },
+  {
+   "client_id": "BEJ02",
+   "name": "Grossiste Béja 2 (fictif)",
+   "zone_id": "BEJ",
+   "lat": 36.7397,
+   "lon": 9.2159,
+   "tw_open_min": 480,
+   "tw_close_min": 660,
+   "service_min": 20,
+   "priority": 1.0
+  },
+  {
+   "client_id": "SOU01",
+   "name": "Grande surface Sousse 1 (fictif)",
+   "zone_id": "SOU",
+   "lat": 35.8305,
+   "lon": 10.6664,
+   "tw_open_min": 360,
+   "tw_close_min": 540,
+   "service_min": 20,
+   "priority": 1.0
+  },
+  {
+   "client_id": "SOU02",
+   "name": "Grossiste Sousse 2 (fictif)",
+   "zone_id": "SOU",
+   "lat": 35.7822,
+   "lon": 10.6098,
+   "tw_open_min": 540,
+   "tw_close_min": 720,
+   "service_min": 20,
+   "priority": 1.0
+  },
+  {
+   "client_id": "NAB01",
+   "name": "Grande surface Nabeul 1 (fictif)",
+   "zone_id": "NAB",
+   "lat": 36.4597,
+   "lon": 10.7602,
+   "tw_open_min": 540,
+   "tw_close_min": 840,
+   "service_min": 20,
+   "priority": 1.0
+  },
+  {
+   "client_id": "NAB02",
+   "name": "Grossiste Nabeul 2 (fictif)",
+   "zone_id": "NAB",
+   "lat": 36.4383,
+   "lon": 10.7952,
+   "tw_open_min": 480,
+   "tw_close_min": 720,
+   "service_min": 20,
+   "priority": 1.0
+  }
+ ],
+ "demand": [
+  {
+   "client_id": "TUN01",
+   "product_id": "LP",
+   "day": 1,
+   "qty": 1521
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "UHT",
+   "day": 1,
+   "qty": 1280
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "YA",
+   "day": 1,
+   "qty": 542
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "LB",
+   "day": 1,
+   "qty": 454
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "FF",
+   "day": 1,
+   "qty": 137
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "BE",
+   "day": 1,
+   "qty": 35
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "LP",
+   "day": 2,
+   "qty": 1530
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "UHT",
+   "day": 2,
+   "qty": 1140
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "YA",
+   "day": 2,
+   "qty": 487
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "LB",
+   "day": 2,
+   "qty": 429
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "FF",
+   "day": 2,
+   "qty": 126
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "BE",
+   "day": 2,
+   "qty": 34
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "LP",
+   "day": 3,
+   "qty": 1560
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "UHT",
+   "day": 3,
+   "qty": 1198
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "YA",
+   "day": 3,
+   "qty": 509
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "LB",
+   "day": 3,
+   "qty": 425
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "FF",
+   "day": 3,
+   "qty": 124
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "BE",
+   "day": 3,
+   "qty": 32
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "LP",
+   "day": 4,
+   "qty": 1590
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "UHT",
+   "day": 4,
+   "qty": 1209
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "YA",
+   "day": 4,
+   "qty": 528
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "LB",
+   "day": 4,
+   "qty": 460
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "FF",
+   "day": 4,
+   "qty": 130
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "BE",
+   "day": 4,
+   "qty": 34
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "LP",
+   "day": 5,
+   "qty": 1722
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "UHT",
+   "day": 5,
+   "qty": 1341
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "YA",
+   "day": 5,
+   "qty": 596
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "LB",
+   "day": 5,
+   "qty": 492
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "FF",
+   "day": 5,
+   "qty": 151
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "BE",
+   "day": 5,
+   "qty": 40
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "LP",
+   "day": 6,
+   "qty": 1902
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "UHT",
+   "day": 6,
+   "qty": 1540
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "YA",
+   "day": 6,
+   "qty": 619
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "LB",
+   "day": 6,
+   "qty": 508
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "FF",
+   "day": 6,
+   "qty": 153
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "BE",
+   "day": 6,
+   "qty": 44
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "LP",
+   "day": 7,
+   "qty": 1435
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "UHT",
+   "day": 7,
+   "qty": 1082
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "YA",
+   "day": 7,
+   "qty": 480
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "LB",
+   "day": 7,
+   "qty": 386
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "FF",
+   "day": 7,
+   "qty": 122
+  },
+  {
+   "client_id": "TUN01",
+   "product_id": "BE",
+   "day": 7,
+   "qty": 32
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LP",
+   "day": 1,
+   "qty": 1052
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "UHT",
+   "day": 1,
+   "qty": 795
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "YA",
+   "day": 1,
+   "qty": 342
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LB",
+   "day": 1,
+   "qty": 310
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "FF",
+   "day": 1,
+   "qty": 93
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "BE",
+   "day": 1,
+   "qty": 24
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LP",
+   "day": 2,
+   "qty": 990
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "UHT",
+   "day": 2,
+   "qty": 825
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "YA",
+   "day": 2,
+   "qty": 347
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LB",
+   "day": 2,
+   "qty": 288
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "FF",
+   "day": 2,
+   "qty": 84
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "BE",
+   "day": 2,
+   "qty": 22
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LP",
+   "day": 3,
+   "qty": 972
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "UHT",
+   "day": 3,
+   "qty": 820
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "YA",
+   "day": 3,
+   "qty": 336
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LB",
+   "day": 3,
+   "qty": 273
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "FF",
+   "day": 3,
+   "qty": 83
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "BE",
+   "day": 3,
+   "qty": 23
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LP",
+   "day": 4,
+   "qty": 1032
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "UHT",
+   "day": 4,
+   "qty": 859
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "YA",
+   "day": 4,
+   "qty": 365
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LB",
+   "day": 4,
+   "qty": 303
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "FF",
+   "day": 4,
+   "qty": 88
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "BE",
+   "day": 4,
+   "qty": 24
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LP",
+   "day": 5,
+   "qty": 1183
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "UHT",
+   "day": 5,
+   "qty": 926
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "YA",
+   "day": 5,
+   "qty": 375
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LB",
+   "day": 5,
+   "qty": 323
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "FF",
+   "day": 5,
+   "qty": 93
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "BE",
+   "day": 5,
+   "qty": 26
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LP",
+   "day": 6,
+   "qty": 1258
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "UHT",
+   "day": 6,
+   "qty": 960
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "YA",
+   "day": 6,
+   "qty": 410
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LB",
+   "day": 6,
+   "qty": 359
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "FF",
+   "day": 6,
+   "qty": 103
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "BE",
+   "day": 6,
+   "qty": 30
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LP",
+   "day": 7,
+   "qty": 968
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "UHT",
+   "day": 7,
+   "qty": 735
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "YA",
+   "day": 7,
+   "qty": 323
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "LB",
+   "day": 7,
+   "qty": 254
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "FF",
+   "day": 7,
+   "qty": 84
+  },
+  {
+   "client_id": "TUN02",
+   "product_id": "BE",
+   "day": 7,
+   "qty": 21
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LP",
+   "day": 1,
+   "qty": 899
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "UHT",
+   "day": 1,
+   "qty": 731
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "YA",
+   "day": 1,
+   "qty": 302
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LB",
+   "day": 1,
+   "qty": 249
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "FF",
+   "day": 1,
+   "qty": 73
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "BE",
+   "day": 1,
+   "qty": 20
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LP",
+   "day": 2,
+   "qty": 857
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "UHT",
+   "day": 2,
+   "qty": 661
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "YA",
+   "day": 2,
+   "qty": 271
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LB",
+   "day": 2,
+   "qty": 245
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "FF",
+   "day": 2,
+   "qty": 74
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "BE",
+   "day": 2,
+   "qty": 18
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LP",
+   "day": 3,
+   "qty": 860
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "UHT",
+   "day": 3,
+   "qty": 639
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "YA",
+   "day": 3,
+   "qty": 290
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LB",
+   "day": 3,
+   "qty": 232
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "FF",
+   "day": 3,
+   "qty": 72
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "BE",
+   "day": 3,
+   "qty": 19
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LP",
+   "day": 4,
+   "qty": 924
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "UHT",
+   "day": 4,
+   "qty": 673
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "YA",
+   "day": 4,
+   "qty": 312
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LB",
+   "day": 4,
+   "qty": 243
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "FF",
+   "day": 4,
+   "qty": 72
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "BE",
+   "day": 4,
+   "qty": 20
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LP",
+   "day": 5,
+   "qty": 977
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "UHT",
+   "day": 5,
+   "qty": 795
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "YA",
+   "day": 5,
+   "qty": 340
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LB",
+   "day": 5,
+   "qty": 270
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "FF",
+   "day": 5,
+   "qty": 86
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "BE",
+   "day": 5,
+   "qty": 22
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LP",
+   "day": 6,
+   "qty": 1082
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "UHT",
+   "day": 6,
+   "qty": 820
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "YA",
+   "day": 6,
+   "qty": 376
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LB",
+   "day": 6,
+   "qty": 290
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "FF",
+   "day": 6,
+   "qty": 86
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "BE",
+   "day": 6,
+   "qty": 24
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LP",
+   "day": 7,
+   "qty": 850
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "UHT",
+   "day": 7,
+   "qty": 655
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "YA",
+   "day": 7,
+   "qty": 277
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "LB",
+   "day": 7,
+   "qty": 234
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "FF",
+   "day": 7,
+   "qty": 70
+  },
+  {
+   "client_id": "BAR01",
+   "product_id": "BE",
+   "day": 7,
+   "qty": 18
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LP",
+   "day": 1,
+   "qty": 592
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "UHT",
+   "day": 1,
+   "qty": 448
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "YA",
+   "day": 1,
+   "qty": 205
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LB",
+   "day": 1,
+   "qty": 163
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "FF",
+   "day": 1,
+   "qty": 52
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "BE",
+   "day": 1,
+   "qty": 13
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LP",
+   "day": 2,
+   "qty": 548
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "UHT",
+   "day": 2,
+   "qty": 458
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "YA",
+   "day": 2,
+   "qty": 183
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LB",
+   "day": 2,
+   "qty": 153
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "FF",
+   "day": 2,
+   "qty": 48
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "BE",
+   "day": 2,
+   "qty": 13
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LP",
+   "day": 3,
+   "qty": 553
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "UHT",
+   "day": 3,
+   "qty": 435
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "YA",
+   "day": 3,
+   "qty": 195
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LB",
+   "day": 3,
+   "qty": 166
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "FF",
+   "day": 3,
+   "qty": 48
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "BE",
+   "day": 3,
+   "qty": 12
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LP",
+   "day": 4,
+   "qty": 571
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "UHT",
+   "day": 4,
+   "qty": 454
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "YA",
+   "day": 4,
+   "qty": 193
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LB",
+   "day": 4,
+   "qty": 170
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "FF",
+   "day": 4,
+   "qty": 48
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "BE",
+   "day": 4,
+   "qty": 13
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LP",
+   "day": 5,
+   "qty": 673
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "UHT",
+   "day": 5,
+   "qty": 517
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "YA",
+   "day": 5,
+   "qty": 213
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LB",
+   "day": 5,
+   "qty": 189
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "FF",
+   "day": 5,
+   "qty": 56
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "BE",
+   "day": 5,
+   "qty": 15
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LP",
+   "day": 6,
+   "qty": 693
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "UHT",
+   "day": 6,
+   "qty": 539
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "YA",
+   "day": 6,
+   "qty": 250
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LB",
+   "day": 6,
+   "qty": 198
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "FF",
+   "day": 6,
+   "qty": 59
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "BE",
+   "day": 6,
+   "qty": 16
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LP",
+   "day": 7,
+   "qty": 549
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "UHT",
+   "day": 7,
+   "qty": 439
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "YA",
+   "day": 7,
+   "qty": 176
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "LB",
+   "day": 7,
+   "qty": 156
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "FF",
+   "day": 7,
+   "qty": 43
+  },
+  {
+   "client_id": "BAR02",
+   "product_id": "BE",
+   "day": 7,
+   "qty": 12
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LP",
+   "day": 1,
+   "qty": 694
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "UHT",
+   "day": 1,
+   "qty": 570
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "YA",
+   "day": 1,
+   "qty": 236
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LB",
+   "day": 1,
+   "qty": 203
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "FF",
+   "day": 1,
+   "qty": 60
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "BE",
+   "day": 1,
+   "qty": 16
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LP",
+   "day": 2,
+   "qty": 684
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "UHT",
+   "day": 2,
+   "qty": 492
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "YA",
+   "day": 2,
+   "qty": 213
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LB",
+   "day": 2,
+   "qty": 191
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "FF",
+   "day": 2,
+   "qty": 57
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "BE",
+   "day": 2,
+   "qty": 14
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LP",
+   "day": 3,
+   "qty": 667
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "UHT",
+   "day": 3,
+   "qty": 523
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "YA",
+   "day": 3,
+   "qty": 230
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LB",
+   "day": 3,
+   "qty": 187
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "FF",
+   "day": 3,
+   "qty": 55
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "BE",
+   "day": 3,
+   "qty": 15
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LP",
+   "day": 4,
+   "qty": 695
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "UHT",
+   "day": 4,
+   "qty": 553
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "YA",
+   "day": 4,
+   "qty": 242
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LB",
+   "day": 4,
+   "qty": 194
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "FF",
+   "day": 4,
+   "qty": 57
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "BE",
+   "day": 4,
+   "qty": 15
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LP",
+   "day": 5,
+   "qty": 789
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "UHT",
+   "day": 5,
+   "qty": 618
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "YA",
+   "day": 5,
+   "qty": 247
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LB",
+   "day": 5,
+   "qty": 205
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "FF",
+   "day": 5,
+   "qty": 65
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "BE",
+   "day": 5,
+   "qty": 17
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LP",
+   "day": 6,
+   "qty": 867
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "UHT",
+   "day": 6,
+   "qty": 641
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "YA",
+   "day": 6,
+   "qty": 270
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LB",
+   "day": 6,
+   "qty": 243
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "FF",
+   "day": 6,
+   "qty": 68
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "BE",
+   "day": 6,
+   "qty": 18
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LP",
+   "day": 7,
+   "qty": 608
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "UHT",
+   "day": 7,
+   "qty": 471
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "YA",
+   "day": 7,
+   "qty": 200
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "LB",
+   "day": 7,
+   "qty": 167
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "FF",
+   "day": 7,
+   "qty": 51
+  },
+  {
+   "client_id": "BIZ01",
+   "product_id": "BE",
+   "day": 7,
+   "qty": 13
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LP",
+   "day": 1,
+   "qty": 458
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "UHT",
+   "day": 1,
+   "qty": 363
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "YA",
+   "day": 1,
+   "qty": 161
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LB",
+   "day": 1,
+   "qty": 134
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "FF",
+   "day": 1,
+   "qty": 37
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "BE",
+   "day": 1,
+   "qty": 10
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LP",
+   "day": 2,
+   "qty": 432
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "UHT",
+   "day": 2,
+   "qty": 336
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "YA",
+   "day": 2,
+   "qty": 149
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LB",
+   "day": 2,
+   "qty": 122
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "FF",
+   "day": 2,
+   "qty": 35
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "BE",
+   "day": 2,
+   "qty": 10
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LP",
+   "day": 3,
+   "qty": 444
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "UHT",
+   "day": 3,
+   "qty": 331
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "YA",
+   "day": 3,
+   "qty": 153
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LB",
+   "day": 3,
+   "qty": 118
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "FF",
+   "day": 3,
+   "qty": 39
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "BE",
+   "day": 3,
+   "qty": 9
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LP",
+   "day": 4,
+   "qty": 483
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "UHT",
+   "day": 4,
+   "qty": 378
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "YA",
+   "day": 4,
+   "qty": 163
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LB",
+   "day": 4,
+   "qty": 134
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "FF",
+   "day": 4,
+   "qty": 40
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "BE",
+   "day": 4,
+   "qty": 11
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LP",
+   "day": 5,
+   "qty": 528
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "UHT",
+   "day": 5,
+   "qty": 385
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "YA",
+   "day": 5,
+   "qty": 172
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LB",
+   "day": 5,
+   "qty": 143
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "FF",
+   "day": 5,
+   "qty": 44
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "BE",
+   "day": 5,
+   "qty": 11
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LP",
+   "day": 6,
+   "qty": 554
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "UHT",
+   "day": 6,
+   "qty": 442
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "YA",
+   "day": 6,
+   "qty": 182
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LB",
+   "day": 6,
+   "qty": 150
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "FF",
+   "day": 6,
+   "qty": 47
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "BE",
+   "day": 6,
+   "qty": 12
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LP",
+   "day": 7,
+   "qty": 409
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "UHT",
+   "day": 7,
+   "qty": 322
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "YA",
+   "day": 7,
+   "qty": 138
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "LB",
+   "day": 7,
+   "qty": 115
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "FF",
+   "day": 7,
+   "qty": 35
+  },
+  {
+   "client_id": "BIZ02",
+   "product_id": "BE",
+   "day": 7,
+   "qty": 10
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LP",
+   "day": 1,
+   "qty": 399
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "UHT",
+   "day": 1,
+   "qty": 306
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "YA",
+   "day": 1,
+   "qty": 134
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LB",
+   "day": 1,
+   "qty": 115
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "FF",
+   "day": 1,
+   "qty": 34
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "BE",
+   "day": 1,
+   "qty": 9
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LP",
+   "day": 2,
+   "qty": 381
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "UHT",
+   "day": 2,
+   "qty": 299
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "YA",
+   "day": 2,
+   "qty": 124
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LB",
+   "day": 2,
+   "qty": 108
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "FF",
+   "day": 2,
+   "qty": 31
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "BE",
+   "day": 2,
+   "qty": 9
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LP",
+   "day": 3,
+   "qty": 394
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "UHT",
+   "day": 3,
+   "qty": 285
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "YA",
+   "day": 3,
+   "qty": 128
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LB",
+   "day": 3,
+   "qty": 101
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "FF",
+   "day": 3,
+   "qty": 32
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "BE",
+   "day": 3,
+   "qty": 8
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LP",
+   "day": 4,
+   "qty": 417
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "UHT",
+   "day": 4,
+   "qty": 300
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "YA",
+   "day": 4,
+   "qty": 139
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LB",
+   "day": 4,
+   "qty": 114
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "FF",
+   "day": 4,
+   "qty": 34
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "BE",
+   "day": 4,
+   "qty": 9
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LP",
+   "day": 5,
+   "qty": 453
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "UHT",
+   "day": 5,
+   "qty": 357
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "YA",
+   "day": 5,
+   "qty": 143
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LB",
+   "day": 5,
+   "qty": 123
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "FF",
+   "day": 5,
+   "qty": 35
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "BE",
+   "day": 5,
+   "qty": 10
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LP",
+   "day": 6,
+   "qty": 464
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "UHT",
+   "day": 6,
+   "qty": 376
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "YA",
+   "day": 6,
+   "qty": 161
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LB",
+   "day": 6,
+   "qty": 133
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "FF",
+   "day": 6,
+   "qty": 40
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "BE",
+   "day": 6,
+   "qty": 11
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LP",
+   "day": 7,
+   "qty": 371
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "UHT",
+   "day": 7,
+   "qty": 280
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "YA",
+   "day": 7,
+   "qty": 121
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "LB",
+   "day": 7,
+   "qty": 104
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "FF",
+   "day": 7,
+   "qty": 29
+  },
+  {
+   "client_id": "BEJ01",
+   "product_id": "BE",
+   "day": 7,
+   "qty": 8
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LP",
+   "day": 1,
+   "qty": 274
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "UHT",
+   "day": 1,
+   "qty": 211
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "YA",
+   "day": 1,
+   "qty": 87
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LB",
+   "day": 1,
+   "qty": 77
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "FF",
+   "day": 1,
+   "qty": 23
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "BE",
+   "day": 1,
+   "qty": 6
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LP",
+   "day": 2,
+   "qty": 250
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "UHT",
+   "day": 2,
+   "qty": 193
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "YA",
+   "day": 2,
+   "qty": 82
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LB",
+   "day": 2,
+   "qty": 68
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "FF",
+   "day": 2,
+   "qty": 22
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "BE",
+   "day": 2,
+   "qty": 6
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LP",
+   "day": 3,
+   "qty": 250
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "UHT",
+   "day": 3,
+   "qty": 202
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "YA",
+   "day": 3,
+   "qty": 85
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LB",
+   "day": 3,
+   "qty": 73
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "FF",
+   "day": 3,
+   "qty": 22
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "BE",
+   "day": 3,
+   "qty": 6
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LP",
+   "day": 4,
+   "qty": 263
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "UHT",
+   "day": 4,
+   "qty": 218
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "YA",
+   "day": 4,
+   "qty": 91
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LB",
+   "day": 4,
+   "qty": 77
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "FF",
+   "day": 4,
+   "qty": 21
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "BE",
+   "day": 4,
+   "qty": 6
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LP",
+   "day": 5,
+   "qty": 297
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "UHT",
+   "day": 5,
+   "qty": 220
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "YA",
+   "day": 5,
+   "qty": 99
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LB",
+   "day": 5,
+   "qty": 83
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "FF",
+   "day": 5,
+   "qty": 23
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "BE",
+   "day": 5,
+   "qty": 6
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LP",
+   "day": 6,
+   "qty": 330
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "UHT",
+   "day": 6,
+   "qty": 244
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "YA",
+   "day": 6,
+   "qty": 106
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LB",
+   "day": 6,
+   "qty": 88
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "FF",
+   "day": 6,
+   "qty": 26
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "BE",
+   "day": 6,
+   "qty": 7
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LP",
+   "day": 7,
+   "qty": 247
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "UHT",
+   "day": 7,
+   "qty": 179
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "YA",
+   "day": 7,
+   "qty": 84
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "LB",
+   "day": 7,
+   "qty": 69
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "FF",
+   "day": 7,
+   "qty": 20
+  },
+  {
+   "client_id": "BEJ02",
+   "product_id": "BE",
+   "day": 7,
+   "qty": 6
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LP",
+   "day": 1,
+   "qty": 936
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "UHT",
+   "day": 1,
+   "qty": 667
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "YA",
+   "day": 1,
+   "qty": 292
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LB",
+   "day": 1,
+   "qty": 241
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "FF",
+   "day": 1,
+   "qty": 77
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "BE",
+   "day": 1,
+   "qty": 19
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LP",
+   "day": 2,
+   "qty": 890
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "UHT",
+   "day": 2,
+   "qty": 675
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "YA",
+   "day": 2,
+   "qty": 272
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LB",
+   "day": 2,
+   "qty": 226
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "FF",
+   "day": 2,
+   "qty": 68
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "BE",
+   "day": 2,
+   "qty": 19
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LP",
+   "day": 3,
+   "qty": 881
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "UHT",
+   "day": 3,
+   "qty": 648
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "YA",
+   "day": 3,
+   "qty": 295
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LB",
+   "day": 3,
+   "qty": 227
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "FF",
+   "day": 3,
+   "qty": 73
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "BE",
+   "day": 3,
+   "qty": 20
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LP",
+   "day": 4,
+   "qty": 924
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "UHT",
+   "day": 4,
+   "qty": 714
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "YA",
+   "day": 4,
+   "qty": 310
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LB",
+   "day": 4,
+   "qty": 239
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "FF",
+   "day": 4,
+   "qty": 73
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "BE",
+   "day": 4,
+   "qty": 19
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LP",
+   "day": 5,
+   "qty": 990
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "UHT",
+   "day": 5,
+   "qty": 789
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "YA",
+   "day": 5,
+   "qty": 334
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LB",
+   "day": 5,
+   "qty": 285
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "FF",
+   "day": 5,
+   "qty": 80
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "BE",
+   "day": 5,
+   "qty": 23
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LP",
+   "day": 6,
+   "qty": 1047
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "UHT",
+   "day": 6,
+   "qty": 821
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "YA",
+   "day": 6,
+   "qty": 368
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LB",
+   "day": 6,
+   "qty": 314
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "FF",
+   "day": 6,
+   "qty": 91
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "BE",
+   "day": 6,
+   "qty": 23
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LP",
+   "day": 7,
+   "qty": 819
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "UHT",
+   "day": 7,
+   "qty": 601
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "YA",
+   "day": 7,
+   "qty": 280
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "LB",
+   "day": 7,
+   "qty": 230
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "FF",
+   "day": 7,
+   "qty": 65
+  },
+  {
+   "client_id": "SOU01",
+   "product_id": "BE",
+   "day": 7,
+   "qty": 17
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LP",
+   "day": 1,
+   "qty": 617
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "UHT",
+   "day": 1,
+   "qty": 473
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "YA",
+   "day": 1,
+   "qty": 201
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LB",
+   "day": 1,
+   "qty": 161
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "FF",
+   "day": 1,
+   "qty": 52
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "BE",
+   "day": 1,
+   "qty": 13
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LP",
+   "day": 2,
+   "qty": 574
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "UHT",
+   "day": 2,
+   "qty": 452
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "YA",
+   "day": 2,
+   "qty": 193
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LB",
+   "day": 2,
+   "qty": 165
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "FF",
+   "day": 2,
+   "qty": 46
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "BE",
+   "day": 2,
+   "qty": 13
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LP",
+   "day": 3,
+   "qty": 565
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "UHT",
+   "day": 3,
+   "qty": 442
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "YA",
+   "day": 3,
+   "qty": 183
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LB",
+   "day": 3,
+   "qty": 153
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "FF",
+   "day": 3,
+   "qty": 46
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "BE",
+   "day": 3,
+   "qty": 12
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LP",
+   "day": 4,
+   "qty": 596
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "UHT",
+   "day": 4,
+   "qty": 472
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "YA",
+   "day": 4,
+   "qty": 203
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LB",
+   "day": 4,
+   "qty": 165
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "FF",
+   "day": 4,
+   "qty": 50
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "BE",
+   "day": 4,
+   "qty": 13
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LP",
+   "day": 5,
+   "qty": 666
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "UHT",
+   "day": 5,
+   "qty": 504
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "YA",
+   "day": 5,
+   "qty": 210
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LB",
+   "day": 5,
+   "qty": 182
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "FF",
+   "day": 5,
+   "qty": 55
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "BE",
+   "day": 5,
+   "qty": 14
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LP",
+   "day": 6,
+   "qty": 725
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "UHT",
+   "day": 6,
+   "qty": 564
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "YA",
+   "day": 6,
+   "qty": 245
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LB",
+   "day": 6,
+   "qty": 203
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "FF",
+   "day": 6,
+   "qty": 61
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "BE",
+   "day": 6,
+   "qty": 16
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LP",
+   "day": 7,
+   "qty": 556
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "UHT",
+   "day": 7,
+   "qty": 422
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "YA",
+   "day": 7,
+   "qty": 179
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "LB",
+   "day": 7,
+   "qty": 152
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "FF",
+   "day": 7,
+   "qty": 44
+  },
+  {
+   "client_id": "SOU02",
+   "product_id": "BE",
+   "day": 7,
+   "qty": 12
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LP",
+   "day": 1,
+   "qty": 900
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "UHT",
+   "day": 1,
+   "qty": 701
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "YA",
+   "day": 1,
+   "qty": 309
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LB",
+   "day": 1,
+   "qty": 245
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "FF",
+   "day": 1,
+   "qty": 78
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "BE",
+   "day": 1,
+   "qty": 20
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LP",
+   "day": 2,
+   "qty": 822
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "UHT",
+   "day": 2,
+   "qty": 637
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "YA",
+   "day": 2,
+   "qty": 295
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LB",
+   "day": 2,
+   "qty": 227
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "FF",
+   "day": 2,
+   "qty": 70
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "BE",
+   "day": 2,
+   "qty": 19
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LP",
+   "day": 3,
+   "qty": 827
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "UHT",
+   "day": 3,
+   "qty": 653
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "YA",
+   "day": 3,
+   "qty": 292
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LB",
+   "day": 3,
+   "qty": 226
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "FF",
+   "day": 3,
+   "qty": 74
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "BE",
+   "day": 3,
+   "qty": 20
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LP",
+   "day": 4,
+   "qty": 889
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "UHT",
+   "day": 4,
+   "qty": 676
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "YA",
+   "day": 4,
+   "qty": 303
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LB",
+   "day": 4,
+   "qty": 240
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "FF",
+   "day": 4,
+   "qty": 74
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "BE",
+   "day": 4,
+   "qty": 21
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LP",
+   "day": 5,
+   "qty": 1039
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "UHT",
+   "day": 5,
+   "qty": 791
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "YA",
+   "day": 5,
+   "qty": 324
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LB",
+   "day": 5,
+   "qty": 280
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "FF",
+   "day": 5,
+   "qty": 84
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "BE",
+   "day": 5,
+   "qty": 22
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LP",
+   "day": 6,
+   "qty": 1095
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "UHT",
+   "day": 6,
+   "qty": 799
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "YA",
+   "day": 6,
+   "qty": 350
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LB",
+   "day": 6,
+   "qty": 301
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "FF",
+   "day": 6,
+   "qty": 87
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "BE",
+   "day": 6,
+   "qty": 23
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LP",
+   "day": 7,
+   "qty": 837
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "UHT",
+   "day": 7,
+   "qty": 661
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "YA",
+   "day": 7,
+   "qty": 272
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "LB",
+   "day": 7,
+   "qty": 233
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "FF",
+   "day": 7,
+   "qty": 71
+  },
+  {
+   "client_id": "NAB01",
+   "product_id": "BE",
+   "day": 7,
+   "qty": 17
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LP",
+   "day": 1,
+   "qty": 615
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "UHT",
+   "day": 1,
+   "qty": 464
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "YA",
+   "day": 1,
+   "qty": 199
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LB",
+   "day": 1,
+   "qty": 161
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "FF",
+   "day": 1,
+   "qty": 48
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "BE",
+   "day": 1,
+   "qty": 14
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LP",
+   "day": 2,
+   "qty": 544
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "UHT",
+   "day": 2,
+   "qty": 431
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "YA",
+   "day": 2,
+   "qty": 186
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LB",
+   "day": 2,
+   "qty": 158
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "FF",
+   "day": 2,
+   "qty": 48
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "BE",
+   "day": 2,
+   "qty": 13
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LP",
+   "day": 3,
+   "qty": 546
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "UHT",
+   "day": 3,
+   "qty": 432
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "YA",
+   "day": 3,
+   "qty": 197
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LB",
+   "day": 3,
+   "qty": 161
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "FF",
+   "day": 3,
+   "qty": 48
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "BE",
+   "day": 3,
+   "qty": 13
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LP",
+   "day": 4,
+   "qty": 616
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "UHT",
+   "day": 4,
+   "qty": 446
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "YA",
+   "day": 4,
+   "qty": 197
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LB",
+   "day": 4,
+   "qty": 167
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "FF",
+   "day": 4,
+   "qty": 49
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "BE",
+   "day": 4,
+   "qty": 14
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LP",
+   "day": 5,
+   "qty": 659
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "UHT",
+   "day": 5,
+   "qty": 527
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "YA",
+   "day": 5,
+   "qty": 228
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LB",
+   "day": 5,
+   "qty": 183
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "FF",
+   "day": 5,
+   "qty": 57
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "BE",
+   "day": 5,
+   "qty": 15
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LP",
+   "day": 6,
+   "qty": 745
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "UHT",
+   "day": 6,
+   "qty": 551
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "YA",
+   "day": 6,
+   "qty": 240
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LB",
+   "day": 6,
+   "qty": 201
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "FF",
+   "day": 6,
+   "qty": 58
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "BE",
+   "day": 6,
+   "qty": 16
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LP",
+   "day": 7,
+   "qty": 563
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "UHT",
+   "day": 7,
+   "qty": 425
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "YA",
+   "day": 7,
+   "qty": 174
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "LB",
+   "day": 7,
+   "qty": 148
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "FF",
+   "day": 7,
+   "qty": 44
+  },
+  {
+   "client_id": "NAB02",
+   "product_id": "BE",
+   "day": 7,
+   "qty": 11
+  }
+ ],
+ "vehicles": [
+  {
+   "vehicle_type": "FR8",
+   "name": "Camion frigorifique 8 t",
+   "refrigerated": 1,
+   "capacity_kg": 6000,
+   "cost_km": 1.1,
+   "fixed_cost_day": 180,
+   "speed_kmh": 50,
+   "co2_kg_km": 0.95,
+   "count_per_platform": 3
+  },
+  {
+   "vehicle_type": "FR3",
+   "name": "Fourgon frigorifique 3,5 t",
+   "refrigerated": 1,
+   "capacity_kg": 1500,
+   "cost_km": 0.7,
+   "fixed_cost_day": 110,
+   "speed_kmh": 60,
+   "co2_kg_km": 0.45,
+   "count_per_platform": 2
+  },
+  {
+   "vehicle_type": "ISO3",
+   "name": "Fourgon isotherme 3,5 t",
+   "refrigerated": 0,
+   "capacity_kg": 1500,
+   "cost_km": 0.6,
+   "fixed_cost_day": 90,
+   "speed_kmh": 60,
+   "co2_kg_km": 0.38,
+   "count_per_platform": 1
+  }
+ ],
+ "parameters": [
+  {
+   "key": "plant_lat",
+   "value": 36.73,
+   "unit": "deg",
+   "description": "Latitude de l'usine (fictive)"
+  },
+  {
+   "key": "plant_lon",
+   "value": 9.18,
+   "unit": "deg",
+   "description": "Longitude de l'usine (fictive)"
+  },
+  {
+   "key": "detour_factor",
+   "value": 1.3,
+   "unit": "-",
+   "description": "Facteur de détour route / vol d'oiseau (hypothèse)"
+  },
+  {
+   "key": "collection_cost_l_km",
+   "value": 0.0004,
+   "unit": "TND/(L.km)",
+   "description": "Coût de collecte du lait cru"
+  },
+  {
+   "key": "milk_plan_margin",
+   "value": 0.1,
+   "unit": "-",
+   "description": "Marge du plan de lait de la 1re passe de M1 (flexibilité laissée à M2)"
+  },
+  {
+   "key": "reception_capacity_l",
+   "value": 38000.0,
+   "unit": "L/j",
+   "description": "Capacité de réception de l'usine"
+  },
+  {
+   "key": "cream_fat_pct",
+   "value": 40.0,
+   "unit": "%",
+   "description": "Matière grasse de la crème"
+  },
+  {
+   "key": "cream_protein_pct",
+   "value": 2.0,
+   "unit": "%",
+   "description": "Protéines de la crème"
+  },
+  {
+   "key": "cream_value_tnd_l",
+   "value": 4.0,
+   "unit": "TND/L",
+   "description": "Valeur de la crème vendue"
+  },
+  {
+   "key": "cream_purchase_tnd_l",
+   "value": 6.0,
+   "unit": "TND/L",
+   "description": "Prix de la crème achetée à l'extérieur"
+  },
+  {
+   "key": "powder_protein_pct",
+   "value": 34.0,
+   "unit": "%",
+   "description": "Protéines de la poudre de lait écrémé"
+  },
+  {
+   "key": "powder_fat_pct",
+   "value": 1.0,
+   "unit": "%",
+   "description": "Matière grasse de la poudre"
+  },
+  {
+   "key": "powder_cost_tnd_kg",
+   "value": 9.0,
+   "unit": "TND/kg",
+   "description": "Prix de la poudre"
+  },
+  {
+   "key": "powder_stock_kg",
+   "value": 300.0,
+   "unit": "kg/j",
+   "description": "Poudre disponible par jour"
+  },
+  {
+   "key": "surplus_value_tnd_l",
+   "value": 0.9,
+   "unit": "TND/L",
+   "description": "Prix de revente du lait excédentaire"
+  },
+  {
+   "key": "unmet_milk_penalty",
+   "value": 50.0,
+   "unit": "TND/L",
+   "description": "Pénalité de besoin en lait non couvert (écart)"
+  },
+  {
+   "key": "safety_stock_penalty",
+   "value": 0.5,
+   "unit": "TND/u",
+   "description": "Pénalité de déficit de stock de sécurité"
+  },
+  {
+   "key": "min_service_rate",
+   "value": 0.0,
+   "unit": "-",
+   "description": "Taux de service minimal imposé (contrainte epsilon)"
+  },
+  {
+   "key": "trunk_cost_pal_km",
+   "value": 0.08,
+   "unit": "TND/(pal.km)",
+   "description": "Coût du transfert usine -> plateforme"
+  },
+  {
+   "key": "lastmile_cost_pal_km",
+   "value": 0.25,
+   "unit": "TND/(pal.km)",
+   "description": "Coût estimé du dernier kilomètre (M3 uniquement)"
+  },
+  {
+   "key": "trunk_co2_kg_pal_km",
+   "value": 0.03,
+   "unit": "kg/(pal.km)",
+   "description": "Émissions du transfert massifié (hypothèse)"
+  },
+  {
+   "key": "cold_radius_min",
+   "value": 180.0,
+   "unit": "min",
+   "description": "Délai maximal plateforme -> zone (chaîne du froid)"
+  },
+  {
+   "key": "network_speed_kmh",
+   "value": 60.0,
+   "unit": "km/h",
+   "description": "Vitesse moyenne pour le rayon de froid"
+  },
+  {
+   "key": "min_platforms",
+   "value": 1.0,
+   "unit": "-",
+   "description": "Nombre minimal de plateformes"
+  },
+  {
+   "key": "max_platforms",
+   "value": 3.0,
+   "unit": "-",
+   "description": "Nombre maximal de plateformes (usine comprise)"
+  },
+  {
+   "key": "invest_budget_tnd",
+   "value": 2500000.0,
+   "unit": "TND",
+   "description": "Budget d'investissement logistique"
+  },
+  {
+   "key": "peak_factor",
+   "value": 1.0,
+   "unit": "-",
+   "description": "Multiplicateur de la demande de pointe pour M3"
+  },
+  {
+   "key": "depot_open_min",
+   "value": 300.0,
+   "unit": "min",
+   "description": "Ouverture des plateformes (5h00)"
+  },
+  {
+   "key": "max_shift_min",
+   "value": 600.0,
+   "unit": "min",
+   "description": "Amplitude maximale d'un chauffeur"
+  },
+  {
+   "key": "cold_max_min",
+   "value": 300.0,
+   "unit": "min",
+   "description": "Durée maximale départ -> livraison d'un produit frais"
+  },
+  {
+   "key": "max_clients_route",
+   "value": 6.0,
+   "unit": "-",
+   "description": "Nombre maximal de clients par tournée"
+  },
+  {
+   "key": "late_penalty_min",
+   "value": 2.0,
+   "unit": "TND/min",
+   "description": "Pénalité de retard (fenêtres souples)"
+  },
+  {
+   "key": "cluster_size",
+   "value": 7.0,
+   "unit": "-",
+   "description": "Clients maximum par instance de tournées (licence restreinte)"
+  },
+  {
+   "key": "rep_day",
+   "value": 1.0,
+   "unit": "-",
+   "description": "Jour représentatif pour les tournées"
+  },
+  {
+   "key": "horizon_days",
+   "value": 7.0,
+   "unit": "j",
+   "description": "Nombre de jours planifiés (<= jours de la demande)"
+  },
+  {
+   "key": "time_limit_s",
+   "value": 60.0,
+   "unit": "s",
+   "description": "Limite de temps du solveur par modèle"
+  },
+  {
+   "key": "mip_gap",
+   "value": 0.002,
+   "unit": "-",
+   "description": "Écart d'optimalité relatif accepté"
+  }
+ ]
+}

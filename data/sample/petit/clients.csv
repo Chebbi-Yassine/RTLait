@@ -1,0 +1,13 @@
+client_id,name,zone_id,lat,lon,tw_open_min,tw_close_min,service_min,priority
+TUN01,Grande surface Tunis 1 (fictif),TUN,36.8149,10.2082,360,660,20,1.0
+TUN02,Grossiste Tunis 2 (fictif),TUN,36.7891,10.1778,360,600,20,1.0
+BAR01,Grande surface Ben Arous 1 (fictif),BAR,36.7865,10.2989,420,720,20,1.0
+BAR02,Grossiste Ben Arous 2 (fictif),BAR,36.7618,10.2026,420,600,20,1.0
+BIZ01,Grande surface Bizerte 1 (fictif),BIZ,37.2306,9.8766,360,600,20,1.0
+BIZ02,Grossiste Bizerte 2 (fictif),BIZ,37.3145,9.8792,420,660,20,1.0
+BEJ01,Grande surface Béja 1 (fictif),BEJ,36.777,9.2053,360,540,20,1.0
+BEJ02,Grossiste Béja 2 (fictif),BEJ,36.7397,9.2159,480,660,20,1.0
+SOU01,Grande surface Sousse 1 (fictif),SOU,35.8305,10.6664,360,540,20,1.0
+SOU02,Grossiste Sousse 2 (fictif),SOU,35.7822,10.6098,540,720,20,1.0
+NAB01,Grande surface Nabeul 1 (fictif),NAB,36.4597,10.7602,540,840,20,1.0
+NAB02,Grossiste Nabeul 2 (fictif),NAB,36.4383,10.7952,480,720,20,1.0

@@ -1,0 +1,38 @@
+key,value,unit,description
+plant_lat,36.73,deg,Latitude de l'usine (fictive)
+plant_lon,9.18,deg,Longitude de l'usine (fictive)
+detour_factor,1.3,-,Facteur de détour route / vol d'oiseau (hypothèse)
+collection_cost_l_km,0.0004,TND/(L.km),Coût de collecte du lait cru
+milk_plan_margin,0.1,-,Marge du plan de lait de la 1re passe de M1 (flexibilité laissée à M2)
+reception_capacity_l,76000.0,L/j,Capacité de réception de l'usine
+cream_fat_pct,40.0,%,Matière grasse de la crème
+cream_protein_pct,2.0,%,Protéines de la crème
+cream_value_tnd_l,4.0,TND/L,Valeur de la crème vendue
+cream_purchase_tnd_l,6.0,TND/L,Prix de la crème achetée à l'extérieur
+powder_protein_pct,34.0,%,Protéines de la poudre de lait écrémé
+powder_fat_pct,1.0,%,Matière grasse de la poudre
+powder_cost_tnd_kg,9.0,TND/kg,Prix de la poudre
+powder_stock_kg,600.0,kg/j,Poudre disponible par jour
+surplus_value_tnd_l,0.9,TND/L,Prix de revente du lait excédentaire
+unmet_milk_penalty,50.0,TND/L,Pénalité de besoin en lait non couvert (écart)
+safety_stock_penalty,0.5,TND/u,Pénalité de déficit de stock de sécurité
+min_service_rate,0.0,-,Taux de service minimal imposé (contrainte epsilon)
+trunk_cost_pal_km,0.08,TND/(pal.km),Coût du transfert usine -> plateforme
+lastmile_cost_pal_km,0.25,TND/(pal.km),Coût estimé du dernier kilomètre (M3 uniquement)
+trunk_co2_kg_pal_km,0.03,kg/(pal.km),Émissions du transfert massifié (hypothèse)
+cold_radius_min,180.0,min,Délai maximal plateforme -> zone (chaîne du froid)
+network_speed_kmh,60.0,km/h,Vitesse moyenne pour le rayon de froid
+min_platforms,1.0,-,Nombre minimal de plateformes
+max_platforms,4.0,-,Nombre maximal de plateformes (usine comprise)
+invest_budget_tnd,2500000.0,TND,Budget d'investissement logistique
+peak_factor,1.0,-,Multiplicateur de la demande de pointe pour M3
+depot_open_min,300.0,min,Ouverture des plateformes (5h00)
+max_shift_min,600.0,min,Amplitude maximale d'un chauffeur
+cold_max_min,300.0,min,Durée maximale départ -> livraison d'un produit frais
+max_clients_route,6.0,-,Nombre maximal de clients par tournée
+late_penalty_min,2.0,TND/min,Pénalité de retard (fenêtres souples)
+cluster_size,7.0,-,Clients maximum par instance de tournées (licence restreinte)
+rep_day,1.0,-,Jour représentatif pour les tournées
+horizon_days,14.0,j,Nombre de jours planifiés (<= jours de la demande)
+time_limit_s,60.0,s,Limite de temps du solveur par modèle
+mip_gap,0.002,-,Écart d'optimalité relatif accepté

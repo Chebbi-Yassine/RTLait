@@ -1,0 +1,5 @@
+platform_id,name,lat,lon,is_plant,fixed_cost_day,invest_tnd,base_cap_pal,module_cap_pal,module_cost_day,module_invest_tnd,max_modules,handling_cost,available
+P0,"Usine (fictive), Béja",36.725,9.182,1,0,0,10.0,5.0,100,150000,2,1.0,1
+P1,Plateforme Ben Arous,36.753,10.219,0,900,900000,20.0,7.5,120,180000,3,1.5,1
+P2,Plateforme Bizerte,37.274,9.873,0,600,600000,10.0,5.0,110,150000,2,1.5,1
+P4,Plateforme Sousse,35.825,10.636,0,750,750000,15.0,7.5,120,180000,2,1.5,1
